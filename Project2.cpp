@@ -9,5 +9,6 @@ int Add(int number1, int number2)
 int main()
 {
     cout << Add(10, 5) << endl;
+    cout << Add(12, 7) << endl;
     return 0;
 }
